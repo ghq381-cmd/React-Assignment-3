@@ -1,0 +1,184 @@
+/* border: solid rgb(57, 56, 56); */
+/* border-right: solid black; */
+/* border-bottom: solid black; */
+/* border-top: none; */
+/* border-left: none; */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgb(255, 245, 230);
+}
+
+.button-increment {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 0px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+#plus {
+  margin-right: 20px;
+  padding: 10px 33px;
+  border-radius: 4.5px;
+  border: solid black;
+  background-color: rgba(99, 253, 99, 0.783);
+  border-top: solid rgb(46, 255, 46);
+  border-left: solid rgb(0, 241, 0);
+  /* background-color: rgba(99, 253, 99, 0.95); */
+  background-color: rgba(99, 253, 99, 0.783);
+  cursor: pointer;
+  font-size: 21.5px;
+}
+
+.subtract {
+  padding: 10px 33px;
+  border-radius: 4.5px;
+  border: solid black;
+  border-top: solid rgb(0, 241, 0);
+  border-left: solid rgb(0, 241, 0);
+  /* background-color: rgba(99, 253, 99, 0.95); */
+  background-color: rgba(99, 253, 99, 0.783);
+
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.Reset {
+  padding: 12.4px 35px;
+  border-radius: 4.5px;
+  border: solid black;
+  font-family: sans-serif, "Poppins";
+  font-weight: 549.9;
+  background-color: rgba(99, 253, 99, 0.783);
+  /* background-color: rgba(99, 253, 99, 0.95); */
+  border-top: solid rgb(0, 241, 0);
+  border-left: solid rgb(0, 241, 0);
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Smooth Button Transition */
+ #plus, .subtract, .Reset {
+  transition: all 0.3s ease;
+}
+
+/* Button Hover Effect */
+ #plus:hover, .subtract:hover, .Reset:hover {
+  background-color: rgb(49, 249, 49);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Button Click Effect */
+ #plus:active, .subtract:active, .Reset:active {
+  transform: scale(0.95);
+  box-shadow: none;
+}
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 35px;
+  }
+
+  .button-increment {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  #plus {
+    margin-right: 0;
+  }
+
+  #plus,
+  .subtract {
+    padding: 12px 32px;
+    /* gap: 222px; */
+  }
+
+  .Reset {
+    padding: 12px 30px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 33px;
+  }
+
+  .button-increment {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  #plus,
+  .subtract {
+    padding: 10px 26px;
+    font-size: 19px;
+  }
+
+  .Reset {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile Responsive */
+
+@media screen and (max-width: 320px) {
+  h1 {
+    font-size: 33px;
+  }
+
+  .button-increment {
+    gap: 8px;
+  }
+
+  #plus,
+  .subtract {
+    padding: 8px 18px;
+  }
+
+  .Reset {
+    padding: 10px 20px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
