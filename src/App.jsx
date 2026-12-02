@@ -13,7 +13,6 @@ function App() {
 
   function decrement() {
     if (count <= 0) {
-      setCount(0)
     }else{
       setCount(count - 1)
     }
